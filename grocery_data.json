@@ -1,0 +1,168 @@
+{
+  "groceryStore": {
+    "name": "Fresh Market Grocery",
+    "location": "Downtown",
+    "inventory": [
+      {
+        "id": 1,
+        "productName": "White Bread",
+        "category": "Bakery",
+        "price": 2.99,
+        "unitsSold": 450,
+        "stock": 120
+      },
+      {
+        "id": 2,
+        "productName": "Whole Milk",
+        "category": "Dairy",
+        "price": 3.49,
+        "unitsSold": 820,
+        "stock": 200
+      },
+      {
+        "id": 3,
+        "productName": "Fresh Eggs (12 pack)",
+        "category": "Dairy",
+        "price": 4.25,
+        "unitsSold": 680,
+        "stock": 150
+      },
+      {
+        "id": 4,
+        "productName": "Bananas (per lb)",
+        "category": "Produce",
+        "price": 0.59,
+        "unitsSold": 1250,
+        "stock": 300
+      },
+      {
+        "id": 5,
+        "productName": "Apples (per lb)",
+        "category": "Produce",
+        "price": 1.99,
+        "unitsSold": 890,
+        "stock": 250
+      },
+      {
+        "id": 6,
+        "productName": "Chicken Breast (per lb)",
+        "category": "Meat",
+        "price": 6.99,
+        "unitsSold": 520,
+        "stock": 80
+      },
+      {
+        "id": 7,
+        "productName": "Ground Beef (per lb)",
+        "category": "Meat",
+        "price": 5.49,
+        "unitsSold": 640,
+        "stock": 100
+      },
+      {
+        "id": 8,
+        "productName": "Rice (5 lb bag)",
+        "category": "Grains",
+        "price": 7.99,
+        "unitsSold": 380,
+        "stock": 90
+      },
+      {
+        "id": 9,
+        "productName": "Pasta",
+        "category": "Grains",
+        "price": 1.49,
+        "unitsSold": 720,
+        "stock": 180
+      },
+      {
+        "id": 10,
+        "productName": "Tomato Sauce",
+        "category": "Canned Goods",
+        "price": 2.29,
+        "unitsSold": 560,
+        "stock": 140
+      },
+      {
+        "id": 11,
+        "productName": "Orange Juice (64 oz)",
+        "category": "Beverages",
+        "price": 4.79,
+        "unitsSold": 410,
+        "stock": 95
+      },
+      {
+        "id": 12,
+        "productName": "Cheddar Cheese (8 oz)",
+        "category": "Dairy",
+        "price": 3.99,
+        "unitsSold": 480,
+        "stock": 110
+      },
+      {
+        "id": 13,
+        "productName": "Yogurt (32 oz)",
+        "category": "Dairy",
+        "price": 4.49,
+        "unitsSold": 390,
+        "stock": 85
+      },
+      {
+        "id": 14,
+        "productName": "Cereal Box",
+        "category": "Breakfast",
+        "price": 4.99,
+        "unitsSold": 620,
+        "stock": 130
+      },
+      {
+        "id": 15,
+        "productName": "Coffee (12 oz)",
+        "category": "Beverages",
+        "price": 8.99,
+        "unitsSold": 340,
+        "stock": 70
+      },
+      {
+        "id": 16,
+        "productName": "Potato Chips",
+        "category": "Snacks",
+        "price": 3.29,
+        "unitsSold": 710,
+        "stock": 160
+      },
+      {
+        "id": 17,
+        "productName": "Frozen Pizza",
+        "category": "Frozen Foods",
+        "price": 5.99,
+        "unitsSold": 530,
+        "stock": 75
+      },
+      {
+        "id": 18,
+        "productName": "Ice Cream (1.5 qt)",
+        "category": "Frozen Foods",
+        "price": 4.69,
+        "unitsSold": 460,
+        "stock": 88
+      },
+      {
+        "id": 19,
+        "productName": "Bottled Water (24 pack)",
+        "category": "Beverages",
+        "price": 5.29,
+        "unitsSold": 950,
+        "stock": 220
+      },
+      {
+        "id": 20,
+        "productName": "Paper Towels (6 rolls)",
+        "category": "Household",
+        "price": 9.99,
+        "unitsSold": 280,
+        "stock": 65
+      }
+    ]
+  }
+}
